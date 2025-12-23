@@ -1,5 +1,6 @@
 <?php
 session_start();
+//php
 
 // Check if user is logged in and is admin
 if (!isset($_SESSION['user_id']) || !isset($_SESSION['role']) || $_SESSION['role'] !== 'admin' || !isset($_SESSION['token'])) {
